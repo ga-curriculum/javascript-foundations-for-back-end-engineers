@@ -1,7 +1,7 @@
 # Instructor Guide: JavaScript Foundations for Back-End Engineers
 
 ## Module Overview
-In this module, learners deepen their JavaScript fluency by reviewing core syntax, functions, and modern ES6+ features relevant for server-side programming. [cite_start]While students may have experience with front-end JavaScript, this session shifts the focus to how JavaScript operates in a "headless" environment like Node.js, where there is no DOM or browser-specific API[cite: 1].
+In this module, learners deepen their JavaScript fluency by reviewing core syntax, functions, and modern ES6+ features relevant for server-side programming. While students may have experience with front-end JavaScript, this session shifts the focus to how JavaScript operates in a "headless" environment like Node.js, where there is no DOM or browser-specific API.
 
 ## Learning Objectives
 By the end of this session, students will be able to:
@@ -23,7 +23,7 @@ By the end of this session, students will be able to:
 ## Delivery Notes & Teaching Tips
 
 ### 1. JavaScript Proficiency in Node.js
-* [cite_start]**Beyond the DOM**: Remind students that `window` and `document` do not exist in back-end environments[cite: 1]. In Node.js, developers interact with the `global` and `process` objects instead.
+* **Beyond the DOM**: Remind students that `window` and `document` do not exist in back-end environments. In Node.js, developers interact with the `global` and `process` objects instead.
 * **Headless Logic**: Emphasize that back-end JavaScript is focused on data processing, file systems, and networking rather than UI manipulation.
 
 ### 2. Modern Syntax (ES6+)
@@ -35,7 +35,7 @@ By the end of this session, students will be able to:
 
 ### 3. Modular Architecture
 * **Encapsulation**: Explain that every file in Node.js is its own module by default.
-* [cite_start]**Maintenance**: Explain that breaking code into small, specialized modules makes back-end systems easier to test, debug, and scale[cite: 1].
+* **Maintenance**: Explain that breaking code into small, specialized modules makes back-end systems easier to test, debug, and scale.
 
 ---
 
